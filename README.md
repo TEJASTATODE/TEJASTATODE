@@ -29,16 +29,6 @@
 
 ---
 
-## 💼 Experience
-
-### Full Stack Developer Intern — PiggyPath `Jan 2026 – Apr 2026`
-- Built dashboards (XP, streaks, leaderboards) for **1k+ users** using Node.js REST APIs, Redis caching, and rate limiting to handle heavy traffic.
-- Engineered a **queue-based leaderboard system** to process multiple submissions smoothly and keep rankings accurate.
-- Developed **4 mini-games** with Firebase Realtime Database for live progress updates.
-- Cut peak-traffic failures by optimizing APIs with asynchronous processing.
-
----
-
 ## 🛠️ Featured Projects
 
 ### 🩺 MediLens — AI-Powered Medicine Detection System
@@ -102,9 +92,31 @@
   <img src="https://nirzak-streak-stats.vercel.app/?user=TEJASTATODE&theme=tokyonight&hide_border=false" />
 </p>
 
+### 📈 Contribution Graph
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TEJASTATODE&theme=tokyonight&no-frame=true&row=1&column=7" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TEJASTATODE&theme=tokyo-night&hide_border=true&area=true" />
 </p>
+
+### 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=TEJASTATODE&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" />
+</p>
+
+### 🔥 Productivity
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/wakatime?username=TEJASTATODE&theme=tokyonight&hide_border=false&layout=compact" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TEJASTATODE&theme=tokyonight&hide_border=false&show_icons=true&show=reviews,discussions_started,prs_merged&count_private=true" />
+</p>
+
+<details>
+  <summary align="center"><b>🐍 Watch my contributions get eaten by a snake</b></summary>
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/TEJASTATODE/TEJASTATODE/output/snake.svg" alt="snake animation" />
+  </p>
+</details>
 
 ---
 
