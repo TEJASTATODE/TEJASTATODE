@@ -1,123 +1,220 @@
 <h1 align="center">Hi 👋, I'm Tejas Tatode</h1>
 
+<h3 align="center">Full Stack Developer · AI/ML Engineer building real-world LLM infrastructure</h3>
+
 <p align="center">
-  <b>Full Stack Developer · AI/ML Engineer</b><br>
-  B.Tech CSE (AI & ML) @ Ramdeobaba University, Nagpur · CGPA 8.2/10
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Product+Developer+Intern+%40+KiwiStays;LLM+Infrastructure+%7C+Agentic+RAG+%7C+Full+Stack;Building+scalable+AI-powered+systems;Design+Patent+Holder+%E2%80%A2+SIH+2025+Institute+Winner;250%2B+DSA+Problems+Solved" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://www.typingeffect.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Building+AI-powered+full-stack+apps;Backend+%7C+ML+pipelines+%7C+System+design;250%2B+DSA+problems+solved;Patent+holder+%E2%80%A2+Hackathon+builder" alt="Typing SVG" /></a>
+  <a href="https://linkedin.com/in/TEJASTATODE">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:tejastatode449@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/TEJASTATODE">
+    <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=TEJASTATODE&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/TEJASTATODE"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:tejastatode449@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/TEJASTATODE"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=TEJASTATODE&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/badge/📍_Nagpur,_India-333333?style=flat-square" />
+  <img src="https://img.shields.io/badge/🎓_B.Tech_CSE_(AI_%26_ML)-333333?style=flat-square" />
+  <img src="https://img.shields.io/badge/CGPA-8.11%2F10-success?style=flat-square" />
 </p>
 
 ---
 
-## 🚀 About Me
+### 🚀 About Me
 
-- 🔭 Currently working on **AI/ML and full-stack development**
-- 🧠 Building real-time, ML-driven systems and scalable backends
-- 🌱 Deepening my skills in **DSA, ML, and system design**
-- 🏆 **Design Patent holder** (Govt. of India) · solved **250+ DSA problems**
-- 🤝 Open to collaborating on **ML, development, and problem-solving**
-- 📫 Reach me at **tejastatode449@gmail.com**
-
----
-
-## 🛠️ Featured Projects
-
-### 🩺 MediLens — AI-Powered Medicine Detection System
-[![Repo](https://img.shields.io/badge/GitHub-Repo-121011?logo=github)](https://github.com/TEJASTATODE) &nbsp; `FastAPI` `Node.js` `MongoDB` `OpenCV` `Gemini AI` `Docker`
-- Full-stack app that scans medicine strips via **OCR** and extracts dosage, usage, warnings, and generic alternatives.
-- **Boosted OCR accuracy by 30%** over baseline PaddleOCR with an OpenCV preprocessing step for blurred/reflective strips, then used Google Gemini to structure raw text.
-- Tested on **200 real-world samples**; built on a microservices architecture with Cloudinary image storage.
-- Deployed via Docker — frontend on Vercel, backend on Render, AI on Hugging Face, CI/CD through GitLab.
-
-### 🛡️ NetSage — ML-Based Network Intrusion Detection System
-[![Repo](https://img.shields.io/badge/GitHub-Repo-121011?logo=github)](https://github.com/TEJASTATODE) &nbsp; `Kafka` `FastAPI` `XGBoost` `Autoencoder` `SHAP` `React`
-- Real-time IDS classifying threats on live traffic using **Apache Kafka** ingestion and **FastAPI WebSockets** for low-latency streaming.
-- Hybrid pipeline: an **Autoencoder** flags anomalies via reconstruction error, **XGBoost** does multi-class classification, **SHAP** explains drivers — **98%+ accuracy, 0.99 ROC-AUC** on UNSW-NB15.
-- Streamed the full **2.5M-record** dataset live via Kafka + Redis Pub/Sub + PostgreSQL to validate end-to-end latency.
-- Shipped a production-grade React + Docker dashboard with live threat feeds and confidence scoring.
+```yaml
+role: "Product Developer Intern @ KiwiStays"
+education: "B.Tech CSE (AI & ML), Ramdeobaba University, Nagpur — 2023 to 2027"
+focus: ["LLM Infrastructure", "Agentic RAG", "Semantic Caching", "High-Performance Backends"]
+learning: ["Distributed Systems", "Vector Search", "System Design"]
+achievements:
+  - "🏅 Design Patent Holder, Govt. of India (No. 481777-001)"
+  - "🏆 Smart India Hackathon (SIH 2025) — Institute Winner"
+  - "🧩 250+ DSA problems across LeetCode, CodeChef (2★), GFG, HackerRank"
+open_to: ["LLM Tooling", "AI Agents", "Scalable Web Systems"]
+contact: "tejastatode449@gmail.com"
+```
 
 ---
 
-## 💻 Tech Stack
+### 💼 Work Experience
 
-**Languages**
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/sql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+<table width="100%">
+<tr>
+<td width="70px" align="center">🛠️</td>
+<td>
 
-**Frontend**
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+**Product Developer Intern — [KiwiStays](https://github.com/TEJASTATODE)** &nbsp; <sub>`Jun 2026 – Present`</sub>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=3ECF8E"/> <img src="https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
 
-**Backend**
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
+Working on the core product for a short-term rental platform end-to-end — from booking UX to the backend and internal marketing tooling.
 
-**Databases**
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+- 🏠 Built core booking, listing, and CRM features in **React** on top of **Supabase (PostgreSQL)**, currently supporting **70+ active property listings** in production.
+- ⚙️ Designed and shipped **serverless functions & REST APIs** that power the booking workflow, listing management, and internal CRM tools used by the ops team.
+- 📈 Built a **Meta Graph API** data pipeline in **Node.js + PostgreSQL** that ingests ad performance data, paired with a **React dashboard** giving the marketing team real-time visibility into **revenue, ROAS, and campaign performance** — replacing manual spreadsheet reporting.
 
-**AI / ML**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+</td>
+</tr>
+<tr>
+<td align="center">🎮</td>
+<td>
 
-**Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+**Full Stack Developer Intern — PiggyPath** &nbsp; <sub>`Jan 2026 – Apr 2026`</sub>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DD0031?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
 
-**Tools**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+Built the engagement layer of a gamified consumer app — the parts that keep **1,000+ active users** coming back daily.
+
+- 🎯 Built gamified dashboards — **XP, streaks, and leaderboards** — backed by **Node.js REST APIs**, serving **1,000+ active users**.
+- 🚀 Introduced **Redis caching** and async job processing to cut database load and eliminate failures during peak-traffic spikes.
+- 🏆 Engineered a **queue-based leaderboard system** to keep concurrent rank updates accurate under load, without race conditions.
+- 🕹️ Shipped **4 Firebase-powered mini-games** with real-time progress sync back to the main dashboard.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🏆 Achievements
+### 🛠️ Featured Projects
 
-- 📜 **Design Patent Registered** (No. 481777-001) — Govt. of India, Designs Act 2000: a GPS-based microcontroller for real-time location, speed, and violation monitoring.
-- 🧩 **250+ DSA problems** solved across LeetCode, CodeChef, GeeksforGeeks, and HackerRank.
-- 🚀 **Smart India Hackathon (SIH 2025)** — selected at institute level among multiple competing teams.
-- 🎤 **Event Manager, Codebreakers Club** — organized **HackSphere 2.0** (500+ participants) and ran technical workshops on AI and Web3.
+#### 🌐 LLM Gateway — *Multi-Provider AI as Infrastructure*
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TEJASTATODE&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEJASTATODE&theme=tokyonight&hide_border=false&layout=compact" />
+<p>
+<a href="https://github.com/TEJASTATODE"><img src="https://img.shields.io/badge/GitHub-Repo-121011?logo=github&style=flat-square"/></a>
+<img src="https://img.shields.io/badge/Cost_Reduction-90%25-success?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cache_Hit_Rate-66%25-blue?style=flat-square"/>
+<img src="https://img.shields.io/badge/Latency-8.8s_→_19ms-orange?style=flat-square"/>
+<img src="https://img.shields.io/badge/Tests-51_passing-brightgreen?style=flat-square"/>
 </p>
 
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=TEJASTATODE&theme=tokyonight&hide_border=false" />
-</p>
+`FastAPI` `Redis` `Qdrant` `PostgreSQL` `Docker` `GitHub Actions`
 
-### 📈 Contribution Graph
+A production-style API gateway that sits in front of multiple LLM providers so callers never have to think about routing, cost, or provider outages.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TEJASTATODE&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TEJASTATODE&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" />
-</p>
-
-### 🔥 Productivity
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/wakatime?username=TEJASTATODE&theme=tokyonight&hide_border=false&layout=compact" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TEJASTATODE&theme=tokyonight&hide_border=false&show_icons=true&show=reviews,discussions_started,prs_merged&count_private=true" />
-</p>
+- 🔀 **Unified routing** across **Gemini, Groq, and OpenAI** with tiered model selection (cheap model first, escalate on complexity) — cutting per-query cost by up to **90%**.
+- ⚡ **Semantic caching layer**: context-aware cache keys + domain-adaptive similarity thresholds (**Qdrant** for vector similarity, **Redis** for hot storage) → **66% cache hit rate**, dropping response time from **8.8s to 19ms** on cache hits.
+- 🛡️ **Resilience layer**: per-provider circuit breakers that detect failures and automatically fail over to a healthy provider — **zero downtime** during simulated provider outages.
+- 📊 **Observability**: async logging pipeline feeding a **React analytics dashboard** for request volume, latency distribution, and cache-hit trends.
+- ✅ **Quality**: **51 unit + integration tests** covering routing logic, cache correctness, and failover behavior, wired into a **GitHub Actions CI/CD** pipeline that blocks merges on failing tests.
 
 <details>
-  <summary align="center"><b>🐍 Watch my contributions get eaten by a snake</b></summary>
-  <p align="center">
-    <img src="https://raw.githubusercontent.com/TEJASTATODE/TEJASTATODE/output/snake.svg" alt="snake animation" />
-  </p>
+<summary><b>Why it matters</b></summary>
+<br/>
+Most teams calling LLM APIs directly eat full-price latency and cost on every repeated or near-duplicate query. This gateway sits in the middle as infrastructure — so any app behind it gets caching, failover, and cost control for free, without changing its own code.
 </details>
 
 ---
 
-<p align="center"><i>"Building things that solve real problems — one commit at a time."</i></p>
+#### 🤖 Support Copilot — *Agentic AI Customer Support Platform*
+
+<p>
+<a href="https://github.com/TEJASTATODE"><img src="https://img.shields.io/badge/GitHub-Repo-121011?logo=github&style=flat-square"/></a>
+<img src="https://img.shields.io/badge/Retrieval_Accuracy-83%25-success?style=flat-square"/>
+<img src="https://img.shields.io/badge/MCP_Tools-8%2B-blue?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker_Services-7-orange?style=flat-square"/>
+</p>
+
+`LangGraph` `pgvector` `MCP` `FastAPI` `Langfuse` `Docker`
+
+An end-to-end agentic support system: an agent that can actually retrieve, decide, and act — with safety rails for the actions that matter.
+
+- 🧠 **Agentic RAG engine** built with **LangGraph**, combining vector + keyword retrieval (**pgvector, RRF fusion**) for **83% retrieval accuracy**, with **human-in-the-loop checkpointing** before high-risk actions like refunds or cancellations.
+- 🔌 **MCP server** exposing **8+ idempotent tools**, backed by a **3-tier memory system** (short-term, episodic, semantic) so the agent keeps persistent context across sessions and never double-executes an action.
+- ⏱️ **Automated workflows**: a **Redis/arq** background scheduler auto-triages incoming tickets and monitors SLAs every 5 minutes, no manual intervention required.
+- 🔐 **Security**: strict **JWT-based RBAC**, protecting every tool call the agent can make.
+- 🐳 **DevOps**: multi-stage **Docker** deployment across **7 services**, full **Langfuse** tracing for LLM observability, and dedicated **prompt-injection defense evaluation**.
+
+<details>
+<summary><b>Why it matters</b></summary>
+<br/>
+Giving an LLM agent real tools (refunds, cancellations, ticket updates) is risky without guardrails. This project's checkpointing, idempotent MCP tools, and RBAC exist specifically so the agent can act autonomously on low-risk tasks while a human stays in the loop for anything irreversible.
+</details>
+
+---
+
+### 💻 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,cpp,c,java,mysql&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,html,css&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" />
+  <img src="https://img.shields.io/badge/Qdrant-DC2626?style=for-the-badge" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kafka,githubactions,vercel,git,postman&theme=dark" /><br/>
+  <img src="https://img.shields.io/badge/LangGraph-1C1C1C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG_%26_Embeddings-412991?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" />
+</p>
+
+---
+
+### 🧪 Testing & QA
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Unit_%26_Integration_Tests-51_passing-brightgreen?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Security_Testing-Prompt_Injection_Eval-critical?style=for-the-badge"/>
+</p>
+
+Testing isn't an afterthought in these projects — it's part of how they're shipped:
+
+| Practice | Where it's applied |
+|---|---|
+| ✅ **Unit & integration testing** | 51 passing tests covering routing, caching, and failover logic in **LLM Gateway** |
+| 🔁 **CI/CD gating** | GitHub Actions pipelines that block merges on failing tests, on both major projects |
+| 🛡️ **Adversarial / security testing** | Dedicated **prompt-injection defense evaluation** for **Support Copilot**, verifying malicious inputs can't hijack agent tool calls |
+| 🧯 **Resilience testing** | Simulated provider outages to validate circuit-breaker failover with zero downtime |
+| 📈 **Observability-driven QA** | **Langfuse** tracing and async logging dashboards used to catch regressions in latency, accuracy, and cache correctness in production-like conditions |
+
+---
+
+### 🏆 Achievements & Leadership
+
+| | |
+|---|---|
+| 📜 **Design Patent Registered** | No. 481777-001 · Govt. of India, Designs Act 2000 — GPS-based microcontroller for real-time location, speed & violation monitoring |
+| 🚀 **Smart India Hackathon (SIH 2025)** | Selected at institute level, competing on real-world student innovation problem statements |
+| 🧩 **250+ DSA Problems Solved** | LeetCode · CodeChef (2★) · GeeksforGeeks · HackerRank |
+| 🎤 **Event Manager, Codebreakers Club** | Organized **HackSphere 2.0** (500+ participants); ran AI & Web3 student workshops |
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TEJASTATODE&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEJASTATODE&theme=tokyonight&hide_border=true&layout=compact" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TEJASTATODE&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=TEJASTATODE&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+<details>
+<summary align="center"><b>🐍 Snake Contribution Graph</b></summary>
+<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TEJASTATODE/TEJASTATODE/output/snake.svg" alt="snake animation" />
+</p>
+</details>
+
+---
+
+<p align="center">
+  <i>"Building real-world AI infrastructure and full-stack systems — one commit at a time."</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?color=blue&label=Reach%20me&query=%24.email&url=https://api.github.com/users/TEJASTATODE&style=for-the-badge&logo=gmail&logoColor=white" />
+</p>
